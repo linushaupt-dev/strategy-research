@@ -1,0 +1,10 @@
+# no data, results or secrets belong in this repo
+data/
+results/
+*.csv
+*.parquet
+*.pkl
+*.xlsx
+.env
+.env.*
+.DS_Store
