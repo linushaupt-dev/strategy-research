@@ -9,7 +9,7 @@ numbers, no data and no private rules or assets are published here.
 "Reviewed" means an AI review read the strategy's own scripts. It did not read everything that
 uses their output, or all charts, spreadsheets and documents, and only some findings were
 checked a second time. "Not verified" means the recorded results should not be relied on, in
-either direction. Takeaways come partly from that AI review.
+either direction. 
 
 | Strategy | Verified status | Main takeaway | Folder |
 | --- | --- | --- | --- |
